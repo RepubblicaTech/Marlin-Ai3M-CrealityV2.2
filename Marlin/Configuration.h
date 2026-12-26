@@ -748,9 +748,18 @@
     #define DEFAULT_KD_LIST { 114.00, 114.00 }
   #else
     // Creality CR-10S S5 Stock MK8 w/BRASS
-    #define  DEFAULT_KP 20.91
-    #define  DEFAULT_KI 1.59
-    #define  DEFAULT_KD 68.97
+    // #define  DEFAULT_KP 20.91
+    // #define  DEFAULT_KI 1.59
+    // #define  DEFAULT_KD 68.97
+    // AnyCubic i3 Mega
+    // #define DEFAULT_KP  15.94
+    // #define DEFAULT_KI   1.17
+    // #define DEFAULT_KD  54.19
+
+    // PID autotune
+    #define DEFAULT_KP 13.1797
+    #define DEFAULT_KI 0.7810
+    #define DEFAULT_KD 55.6035
   #endif
 #else
   #define BANG_MAX 255    // Limit hotend current while in bang-bang mode; 255=full current
