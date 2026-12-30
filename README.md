@@ -1,26 +1,12 @@
-# Backstory
+# Hybrid 3d printer Marlin configuration
 
-If you read the description, your question would be:
-> Why this weird combo?
+This is a custom Marlin configuration targeted to a stock Anycubic i3 Mega 3d printer using a CrealityV1.1 board and a display from the Creality CR-10 S5.
 
-Well, long story short: i broke my Anicubic i3 Mega board and I needed a replacement quick.
-Since we had a unused Creality CR10-S5, I took its external case and decided to use it as a replacement board.
+# Lore?
+I shorted out the heater cartridge while the printer was on and I fried the board...
+I had a Creality printer lying around, so I took its board and simply used it in place of the Anycubic one.
+I went back and forth with Google Gemini ~~please don't punish me for this i'm not an electronics guy or something~~ on fixing some bad connections and adapting other ones to this board, especially because a few components were connected to a custom Anycubic PCB external to the mainboard.
 
-The hardware part was kind of easy, the only modification were to invert a few of the cables that connect the motors and to adapt wires like the nozzle thermistor to a JST connector out of the "proprietary" cable that was directly connected to a custom Anycubic PCB. 
+Then the firmware part came, and this repo contains the config headers that should be copied into the `Marlin` folder of the firmware's source code to be compiled and uploaded onto a CrealityV1 board.
 
-On the firmware side, i started from the defualt config for the CrealityV2.2 board and changed essential settings like print sizes. I also noticed one of the onboard MOSFET for the bed heater was likely shorted out so the board was giving constant "heat up" signals to the bed, so i had to change the pins to D11 (i chose that place). Which also meant creating a connector for that part.
-
-# What next?
-
-For now, the board still sits in that Creality case, but i don't want the actual mess that I currently have, so I may print various "adapters" sooner or later to screw the Creality board into the Anycubic casing, remove all unnecessary cables (and re-do the cable management).
-
-# To be honest...
-
-...I didn't do all of this by myself. I have to say i went back-and-forth with Google Gemini to get most of the help, especially regarding the firmware configuration since Marlin has A LOT of settings to go through.
-But still, this was a nice thing spending some time on.
-
-Probably nobody will ever need something like this, but at least I can keep it somewhere safe for the time being. Or i guess if you ever want to mod your Anycubic printer and use a Creality board, then you're welcome.
-
-# NOTES
-
-I may or may not try keeping this fork as updated as i can to the upstream project.
+I'll try to keep this configuration updates as much as i can to the upstream firmware for the time i'll be using this printer as it is.
